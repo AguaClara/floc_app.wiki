@@ -6,6 +6,7 @@ The camera AguaClara uses is the FLIR Spinnaker 1.10 (as pictured)
 ![](http://www.connectingindustry.com/Data/Images/Image_Bank/35393/flir-blackfly-cs-front-back-gige.JPG)
 
 Image source: http://www.connectingindustry.com/Data/Images/Image_Bank/35393/flir-blackfly-cs-front-back-gige
+
 We spent a couple weeks figuring out how to use this camera, connect it with our computers, and get familiar with its software.
 
 On the software front, we code in Python and used several tutorials from OpenCV to get familiar with image processing in Python. 
