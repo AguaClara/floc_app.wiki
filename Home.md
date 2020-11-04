@@ -1,6 +1,6 @@
 The Floc App team is one of AguaClara's Apps & Algorithms subteams. Our goal is to create a program that analyzes pictures of suspensions, and counts and measures particles left over after flocculation.
 
-We have two main goals for Spring 2019: Confirm that the current code is able to identify all flocs that are in focus and start to create the app to make this accessible to users.
+We have two main goals for Fall 2020: Update the GUI and start using gradients for floc detection. 
 
 The camera AguaClara uses is the FLIR Spinnaker 1.10 (as pictured)
 ![](http://www.connectingindustry.com/Data/Images/Image_Bank/35393/flir-blackfly-cs-front-back-gige.JPG)
